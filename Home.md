@@ -16,3 +16,9 @@ Bike-sharing rental process is highly correlated to the environmental and season
 The core data set is related to the two-year historical log corresponding to years 2011 and 2012 from Capital Bikeshare system, Washington D.C., USA which is publicly available in the [Capital Bikeshare system data][capitalbikeshare-url].
 
 We aggregated the data on two hourly and daily basis and then extracted and added the corresponding weather and seasonal information. Weather information are extracted from [Free Metereology][freemeteo-url].
+
+## Method
+Using deep learning method
+
+## Code
+open "Predicting_bike_sharing_data.ipynb"
